@@ -1,0 +1,21 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g clip-path="url(#clip0)">
+    <path d="M18.0077 0H5.99234C2.68286 0 0 2.68286 0 5.99234V18.0077C0 21.3171 2.68286 24 5.99234 24H18.0077C21.3171 24 24 21.3171 24 18.0077V5.99234C24 2.68286 21.3171 0 18.0077 0Z" fill="url(#paint0_linear)"/>
+    <path d="M18.0077 0H5.99234C2.68286 0 0 2.68286 0 5.99234V18.0077C0 21.3171 2.68286 24 5.99234 24H18.0077C21.3171 24 24 21.3171 24 18.0077V5.99234C24 2.68286 21.3171 0 18.0077 0Z" fill="url(#paint1_radial)"/>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M12.1969 21.0791C10.3967 21.0791 9.56012 20.8163 8.10599 19.7651C7.18619 20.9477 4.27353 21.8719 4.14649 20.2907C4.14649 19.1037 3.88369 18.1007 3.58585 17.0057C3.23109 15.6567 2.82812 14.1543 2.82812 11.9775C2.82812 6.77849 7.09422 2.86719 12.1487 2.86719C17.2075 2.86719 21.1714 6.97121 21.1714 12.0257C21.1884 17.002 17.1731 21.0525 12.1969 21.0791ZM12.2713 7.36102C9.8098 7.23401 7.89136 8.93782 7.46651 11.6096C7.11611 13.8215 7.73807 16.5151 8.26804 16.6553C8.52208 16.7166 9.16156 16.1998 9.56012 15.8012C10.2192 16.2565 10.9867 16.53 11.7852 16.594C14.3357 16.7167 16.5151 14.7749 16.6863 12.2272C16.786 9.67402 14.8222 7.51152 12.2713 7.36541V7.36102Z" fill="white"/>
+  </g>
+  <defs>
+    <linearGradient id="paint0_linear" x1="2.82833" y1="18.2529" x2="24" y2="12" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#44CCFF"/>
+      <stop offset="0.662" stop-color="#5533EE"/>
+      <stop offset="1" stop-color="#9933DD"/>
+    </linearGradient>
+    <radialGradient id="paint1_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(-0.570979 -10.5404) rotate(51.356) scale(29.1244 12)">
+      <stop stop-color="#0000FF"/>
+      <stop offset="1" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip0">
+      <rect width="24" height="24" fill="white"/>
+    </clipPath>
+  </defs>
+</svg>

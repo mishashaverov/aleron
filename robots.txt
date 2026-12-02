@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aleron-kazan.ru/sitemap.xml
