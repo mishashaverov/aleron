@@ -22,7 +22,7 @@ if lsof -nP -iTCP:8765 -sTCP:LISTEN >/dev/null 2>&1; then
 fi
 printf 'Обновляю ветку wip/about-harness...\n'
 git pull --ff-only origin wip/about-harness || fail 'Не удалось безопасно обновить проект.'
-[ -f about/index.html ] || fail 'Страница about/index.html не найдена.'
+[ -f preview-index.html ] || fail 'Страница preview-index.html не найдена.'
 printf '\nЗапускаю локальный сервер...\n'
 python3 -m http.server 8765 --bind 127.0.0.1 &
 server_pid=$!
@@ -30,11 +30,11 @@ cleanup() { kill "$server_pid" 2>/dev/null || true; }
 trap cleanup EXIT INT TERM
 ready=0
 for attempt in {1..30}; do
-  if curl --fail --silent --output /dev/null http://127.0.0.1:8765/about/; then ready=1; break; fi
+  if curl --fail --silent --output /dev/null http://127.0.0.1:8765/preview-index.html; then ready=1; break; fi
   if ! kill -0 "$server_pid" 2>/dev/null; then break; fi
   sleep 0.2
 done
 [ "$ready" -eq 1 ] || fail 'Сервер не запустился или страница не открылась.'
 printf 'Открываю страницу. Держите это окно открытым; для остановки нажмите Control+C.\n'
-open -a 'Google Chrome' 'http://localhost:8765/about/' || open 'http://localhost:8765/about/' || fail 'Не удалось открыть браузер.'
+open -a 'Google Chrome' 'http://localhost:8765/preview-index.html' || open 'http://localhost:8765/preview-index.html' || fail 'Не удалось открыть браузер.'
 wait "$server_pid" || true
