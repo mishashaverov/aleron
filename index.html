@@ -7,7 +7,7 @@
   <meta name="description" content="Проектирование и установка видеонаблюдения для частных домов, дач и квартир в Казани">
   <title>Установка видеонаблюдения в Казани — Алерон</title>
   <link rel="stylesheet" href="./styles.css">
-  <script src="./app.js?rev=22" defer></script>
+  <script src="./app.js?rev=23" defer></script>
 </head>
 <body data-page="home">
   <header class="site-header" id="top">
@@ -134,7 +134,7 @@
     </section>
 
     <section class="section reviews">
-      <div class="section-head"><div><h2 class="reviews-title-desktop">Отзывы<br>о нашей работе</h2><h2 class="reviews-title-mobile">Отзывы о нашей<br>работе</h2></div><div class="rating"><div class="rating-score"><strong>5,0</strong><span class="rating-stars">★★★★★</span></div><span class="rating-caption">по отзывам клиентов</span></div></div>
+      <div class="section-head"><div><h2><span class="reviews-title-desktop">Отзывы<br>о нашей работе</span><span class="reviews-title-mobile">Отзывы о нашей<br>работе</span></h2></div><div class="rating"><div class="rating-score"><strong>5,0</strong><span class="rating-stars">★★★★★</span></div><span class="rating-caption">по отзывам клиентов</span></div></div>
       <div class="review-grid horizontal-mobile">
         <blockquote><p>«Подсказали, где камеры действительно нужны, а где можно не переплачивать. После монтажа видно калитку, въезд и машину. Архив и просмотр с телефона работают без сбоев»</p><footer><img src="./assets/review-avatar.png" alt="Алексей"><span><b>Алексей</b>Усады</span></footer></blockquote>
         <blockquote><p>«Согласовали ракурсы заранее и аккуратно провели кабель по фасаду. Отдельно настроили уведомления на движение у ворот. Пользоваться приложением оказалось проще, чем ожидала»</p><footer><img src="./assets/review-avatar-marina.png" alt="Марина"><span><b>Марина</b>Салмачи</span></footer></blockquote>
@@ -162,7 +162,7 @@
 
     <section class="section final-cta" id="final-form">
       <div><h2>Рассчитаем систему<br>видеонаблюдения<br>для вашего дома</h2><p>Расскажите, что нужно видеть и где расположен объект. Предложим схему, состав оборудования и понятную<br>смету.</p></div>
-      <form class="lead-form"><label><span>Имя</span><input type="text" placeholder="Ввести" required></label><label><span>Телефон</span><input type="tel" placeholder="+7 999 000-00-00" required></label><label><span>Где нужна система</span><select required><option>Частный дом</option><option>Дача</option><option>Квартира</option></select></label><label class="wide"><span>Комментарий</span><textarea placeholder="Какие зоны вы хотите видеть" required></textarea></label><label class="consent"><input type="checkbox" required><i><img src="./assets/figma/Check_Big.svg" alt="" aria-hidden="true"></i><span>Согласен на обработку персональных данных</span></label><button class="btn btn-dark" type="submit">Получить расчет <span>→</span></button></form>
+      <form class="lead-form" data-lead-form><label><span>Имя</span><input type="text" name="name" autocomplete="name" placeholder="Ввести" required></label><label><span>Телефон</span><input type="tel" name="phone" autocomplete="tel" placeholder="+7 999 000-00-00" required></label><label><span>Где нужна система</span><select name="object_type" required><option>Частный дом</option><option>Дача</option><option>Квартира</option></select></label><label class="wide"><span>Комментарий</span><textarea name="comment" placeholder="Какие зоны вы хотите видеть" required></textarea></label><label class="consent"><input type="checkbox" name="consent" required><i><img src="./assets/figma/Check_Big.svg" alt="" aria-hidden="true"></i><span>Согласен на обработку персональных данных</span></label><button class="btn btn-dark" type="submit">Получить расчет <span>→</span></button><p class="lead-form-status" role="status" aria-live="polite" hidden></p></form>
     </section>
   </main>
 

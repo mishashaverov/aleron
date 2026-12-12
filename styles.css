@@ -1168,3 +1168,6 @@ main>.section.final-cta{padding-top:0;padding-bottom:0;background:#e9153b}
 
 /* Отступ между красным финальным блоком и футером: 64 px. */
 main > .section.final-cta{margin-bottom:64px!important}
+
+/* Сообщение показывается только до подключения отправки формы. */
+.lead-form-status:not([hidden]){grid-column:1 / -1;margin:0;color:#fff;font-size:14px;line-height:1.4}

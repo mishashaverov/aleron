@@ -33,7 +33,7 @@ const zoneData={entrance:['Камера 01','Вход в дом','Узнать �
 document.querySelectorAll('.hotspot').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.hotspot').forEach(x=>x.classList.remove('is-active'));btn.classList.add('is-active');const d=zoneData[btn.dataset.zone],box=document.querySelector('.zone-info');box.querySelector('.zone-number').textContent=d[0];box.querySelector('h3').textContent=d[1];box.querySelector('p').textContent=d[2];box.querySelector('.zone-mini b').textContent=d[3];box.querySelector('.zone-mini small').textContent=d[4]}));
 
 document.querySelectorAll('.problem-list details,.faq-list details,.price-note').forEach(item=>item.addEventListener('toggle',()=>{const list=item.parentElement;if(item.open){[...list.children].filter(x=>x!==item&&x.tagName==='DETAILS').forEach(x=>x.open=false)}list.querySelectorAll('details').forEach(x=>{const icon=x.matches('.price-note')?x.querySelector('summary span'):x.querySelector('summary i');if(icon)icon.textContent=x.open?'−':'+'})}));
-document.querySelectorAll('form').forEach(form=>form.addEventListener('submit',e=>{e.preventDefault();const btn=form.querySelector('button[type="submit"]');if(btn){btn.textContent='Заявка отправлена';btn.disabled=true}}));
+document.querySelectorAll('[data-lead-form]').forEach(form=>form.addEventListener('submit',e=>{e.preventDefault();const status=form.querySelector('.lead-form-status');if(status){status.textContent='Отправка заявки пока не подключена. Свяжитесь с нами по телефону.';status.hidden=false}}));
 
 const mobileTypography=window.matchMedia('(max-width:760px)');
 const originalText=new WeakMap();
