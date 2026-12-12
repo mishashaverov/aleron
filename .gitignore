@@ -1,2 +1,7 @@
 .DS_Store
 *.zip
+harness/node_modules/
+harness/artifacts/
+design-qa/artifacts/
+design-qa/reference/*.png
+design-qa/actual/

@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "project": "Алерон",
+  "qa": {
+    "viewports": [
+      {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900,
+        "deviceScaleFactor": 1
+      }
+    ],
+    "referenceDir": "reference",
+    "outputDir": "artifacts",
+    "pixel": {
+      "threshold": 0.1,
+      "maxMismatchRatio": 0.001,
+      "includeAA": false
+    },
+    "geometry": {
+      "tolerance": {
+        "x": 2,
+        "y": 2,
+        "width": 2,
+        "height": 2
+      },
+      "includeExtraDomNodes": false
+    },
+    "actualDir": "actual"
+  },
+  "correction": {
+    "maxIterations": 2,
+    "correctionCommand": ""
+  }
+}

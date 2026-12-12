@@ -1,0 +1,56 @@
+{
+  "$schema": "./acceptance.schema.json",
+  "version": "1.0",
+  "project": "replace-with-project-name",
+  "design": {
+    "spec": "path/to/design.spec.json",
+    "assetManifest": "path/to/figma-assets.manifest.json"
+  },
+  "implementation": {
+    "brief": "06-build/implementation-brief.md",
+    "criteria": "06-build/acceptance-criteria.md"
+  },
+  "qa": {
+    "viewports": [
+      {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900,
+        "deviceScaleFactor": 1
+      },
+      {
+        "name": "tablet",
+        "width": 768,
+        "height": 1024,
+        "deviceScaleFactor": 1
+      },
+      {
+        "name": "mobile",
+        "width": 393,
+        "height": 852,
+        "deviceScaleFactor": 1
+      }
+    ],
+    "referenceDir": "reference",
+    "outputDir": "artifacts/qa",
+    "pixel": {
+      "threshold": 0.1,
+      "maxMismatchRatio": 0.001,
+      "includeAA": false
+    },
+    "geometry": {
+      "tolerance": {
+        "x": 2,
+        "y": 2,
+        "width": 2,
+        "height": 2
+      },
+      "includeExtraDomNodes": false
+    },
+    "actualDir": "actual"
+  },
+  "correction": {
+    "maxIterations": 2,
+    "correctionCommand": ""
+  }
+}

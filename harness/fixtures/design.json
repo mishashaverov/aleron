@@ -1,0 +1,7 @@
+{
+  "source": { "type": "fixture", "name": "qa-fixture" },
+  "viewports": [{ "name": "desktop", "width": 320, "height": 180 }],
+  "nodes": [
+    { "id": "hero", "name": "Hero", "type": "FRAME", "bounds": { "x": 0, "y": 0, "width": 320, "height": 100 } }
+  ]
+}

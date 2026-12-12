@@ -1,0 +1,25 @@
+{
+  "name": "design-to-code-harness",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Project-independent orchestration and visual verification tools for Figma-to-code workflows.",
+  "bin": {
+    "design-harness": "./bin/design-harness.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "lint": "node --check bin/design-harness.js && node --check src/lib/*.js && node --check tests/*.test.js",
+    "doctor": "node bin/design-harness.js doctor",
+    "pixel-diff": "node bin/design-harness.js pixel-diff",
+    "geometry-diff": "node bin/design-harness.js geometry-diff",
+    "qa": "node bin/design-harness.js qa",
+    "orchestrate": "node bin/design-harness.js orchestrate"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.0.8",
+    "pixelmatch": "^6.0.0",
+    "pngjs": "^7.0.0",
+    "svgo": "^3.3.2"
+  }
+}
