@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8f8fa">
+  <meta name="description" content="Проектирование и установка видеонаблюдения для частных домов, дач и квартир в Казани">
+  <title>Установка видеонаблюдения в Казани — Алерон</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js?rev=23" defer></script>
+</head>
+<body data-page="home">
+{{component:header}}
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="hero-kicker">Казань и пригород</p>
+        <h1>Установка<br>видеонаблюдения<br>в Казани</h1>
+        <p class="hero-lead">Проектируем и устанавливаем системы для частных домов, дач и квартир. Покажем нужные зоны днем и ночью, настроим запись и доступ с телефона.</p>
+        <div class="hero-actions"><a class="btn btn-red" href="#calculate">Получить расчет <span>→</span></a></div>
+      </div>
+      <div class="hero-visual" aria-label="Монтаж камеры на фасаде частного дома">
+        <div class="camera-frame"><span>CAM 01</span><i></i><b>REC</b></div>
+      </div>
+      <div class="hero-trust">
+        <span><img src="./assets/benefit-time.svg" alt=""><b>Расчет за 1 день</b></span>
+        <span><img src="./assets/benefit-warranty.svg" alt=""><b>Гарантия 12 месяцев</b></span>
+        <span><img src="./assets/benefit-phone.svg" alt=""><b>Доступ с телефона iOS/Android</b></span>
+      </div>
+    </section>
+
+    <section class="section section-quiz" id="calculate">
+      <div class="section-head"><div><h2>Рассчитайте систему<br>за 2 минуты</h2></div><p>Ответьте на три вопроса. Покажем<br class="mobile-break"> подходящий состав и ориентир по стоимости.</p></div>
+      <div class="quiz-card" data-quiz>
+        <div class="quiz-top"><div class="progress"><i></i></div><span class="quiz-count">Шаг 1 из 4</span></div>
+        <div class="quiz-step is-active" data-step="1"><h3>Где нужна система?</h3><div class="option-grid option-grid--three"><button data-value="house">Частный дом</button><button data-value="dacha">Дача</button><button data-value="flat">Квартира</button></div></div>
+        <div class="quiz-step" data-step="2"><h3>Какие зоны нужно видеть?</h3><div class="option-grid option-grid--five"><button data-value="entrance">Вход</button><button data-value="gate">Ворота и въезд</button><button data-value="parking">Парковка</button><button data-value="yard">Двор</button><button data-value="perimeter">Периметр</button></div></div>
+        <div class="quiz-step" data-step="3"><h3>На объекте есть стабильный интернет?</h3><div class="option-grid option-grid--three"><button data-value="yes">Да</button><button data-value="no">Нет</button><button data-value="unknown">Не уверен</button></div></div>
+        <div class="quiz-step" data-step="4"><h3>Куда отправить расчет?</h3><div class="quiz-fields"><label><span>Имя</span><input type="text" placeholder="Как к вам обращаться"></label><label><span>Телефон</span><input type="tel" placeholder="+7 999 000-00-00"></label></div></div>
+        <div class="quiz-result" hidden><span class="result-label">Предварительный вариант</span><h3>6 IP-камер<br>с архивом на 14 дней</h3><strong>99 900 ₽</strong><p>Монтаж и настройка доступа с телефона включены.</p><div><a class="btn btn-dark" href="/komplekty-videonablyudeniya/dlya-doma-6-kamer/">Открыть комплект <span>→</span></a><a class="btn btn-red" href="#final-form">Получить точную смету <span>→</span></a></div></div>
+        <div class="quiz-controls"><button class="btn btn-outline quiz-back" type="button" hidden><span class="quiz-back-label">Назад</span></button><button class="btn btn-red quiz-next" type="button" disabled>Далее <span>→</span></button></div>
+      </div>
+    </section>
+
+    <section class="section" id="solutions">
+      <div class="section-head section-head--wide"><div><h2>Что вы будете видеть<br>после установки</h2></div><p>Сначала определяем задачу каждой камеры, затем выбираем ракурс и объектив. Поэтому в кадре остается то, что действительно важно.</p></div>
+      <div class="vision-grid horizontal-mobile">
+        <article class="vision-card vision-card--photo"><img src="./assets/figma/vision-entrance.webp" alt="Входная группа дома днем"><div class="viewfinder"><span>ВХОД / ДЕНЬ</span></div><h3>Кто подошел<br>к дому</h3><p>Крупный план входной группы днем</p></article>
+        <article class="vision-card vision-card--photo"><img src="./assets/figma/vision-gate.webp" alt="Автомобиль въезжает на участок"><h3>Кто въехал<br>на участок</h3><p>Ворота и номер автомобиля</p></article>
+        <article class="vision-card vision-card--photo"><img src="./assets/figma/vision-car.webp" alt="Автомобиль под видеонаблюдением"><div class="viewfinder" aria-hidden="true"></div><h3>Что происходит<br>с машиной</h3><p>Парковка и зона рядом</p></article>
+        <article class="vision-card vision-card--photo"><img src="./assets/figma/vision-yard.webp" alt="Двор и участок под видеонаблюдением"><h3>Что происходит<br>во дворе</h3><p>Общий план участка</p></article>
+        <article class="vision-card vision-card--night"><img src="./assets/figma/vision-night.webp" alt="Ночное изображение с камеры"><div class="viewfinder"><span>IR / 03:12</span></div><h3>Видно ли лицо<br>ночью</h3><p>Ночной кадр с подсветкой</p></article>
+        <div class="vision-phone-stage">
+          <img class="vision-phone-underlay" src="./assets/figma/vision-phone-cutout.png" alt="" aria-hidden="true">
+          <article class="vision-card vision-card--red vision-card--phone">
+            <img class="vision-phone-card-image" src="./assets/figma/vision-phone-card.jpg" alt="" aria-hidden="true">
+            <picture>
+              <source media="(max-width: 760px)" srcset="./assets/figma/mobile/vision-ellipse.png">
+              <img class="vision-phone-ellipse" src="./assets/figma/vision-ellipse-35.png" alt="" aria-hidden="true">
+            </picture>
+            <picture>
+              <source media="(max-width: 760px)" srcset="./assets/figma/mobile/vision-phone-cutout.png">
+              <img class="vision-phone-main" src="./assets/figma/vision-phone-cutout.png" alt="Архив камер в мобильном приложении">
+            </picture>
+            <div class="vision-phone-copy"><h3>Что было несколько<br>дней назад</h3><p>Архив в мобильном<br>приложении</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+{{component:kits}}
+
+    <section class="section section-zones" id="zones">
+      <div class="section-head section-head--wide"><div><h2>Зоны контроля</h2></div><p>Нажмите на точку, чтобы увидеть задачу<br>камеры и пример кадра.</p></div>
+      <div class="zone-board">
+        <div class="house-map" aria-label="Схема зон наблюдения вокруг дома">
+          <button class="hotspot is-active" style="--x:34%;--y:55%" data-zone="entrance" aria-label="Вход"><span>1</span></button>
+          <button class="hotspot" style="--x:16%;--y:75%" data-zone="gate" aria-label="Ворота"><span>2</span></button>
+          <button class="hotspot" style="--x:57%;--y:76%" data-zone="parking" aria-label="Парковка"><span>3</span></button>
+          <button class="hotspot" style="--x:76%;--y:38%" data-zone="yard" aria-label="Двор"><span>4</span></button>
+          <button class="hotspot" style="--x:88%;--y:72%" data-zone="perimeter" aria-label="Периметр"><span>5</span></button>
+        </div>
+        <aside class="zone-info"><span class="zone-number">Камера 01</span><h3>Вход в дом</h3><p>Узнать человека до того, как он позвонит</p><div class="zone-mini"><span>Задача кадра</span><b>Лицо в деталях</b><small>до 4 метров</small></div><div class="zone-links"><a href="/videonablyudenie-dlya-chastnogo-doma/">Видеонаблюдение для дома <span>→</span></a><a href="/ulichnoe-videonablyudenie/">Уличное видеонаблюдение <span>→</span></a><a href="/videonablyudenie-vhod-vezd-dvor/">Вход, въезд и двор <span>→</span></a></div></aside>
+      </div>
+    </section>
+
+    <section class="section problems">
+      <div class="section-head"><div><h2>Почему просто купить<br>камеры недостаточно</h2></div><p>Мы начинаем с зон, расстояний и ожидаемого результата. После этого подбираем камеры, объективы, архив и способ подключения.</p></div>
+      <div class="problem-list">
+        <article class="problem-card"><img class="problem-icon" src="./assets/figma/problem-face.svg" alt="" aria-hidden="true"><h3>Лицо не разобрать</h3><p>Камеру выбрали без учета расстояния<br>до человека и нужной детализации.</p></article>
+        <article class="problem-card problem-card--dark"><img class="problem-icon" src="./assets/figma/problem-car.svg" alt="" aria-hidden="true"><h3>Номер автомобиля засвечен</h3><p>Неправильный угол и режим съемки делают номер нечитаемым ночью.</p></article>
+        <article class="problem-card problem-card--red"><img class="problem-icon" src="./assets/figma/problem-archive.svg" alt="" aria-hidden="true"><h3>Архива не хватает</h3><p>Объем накопителя не рассчитали под количество камер и срок хранения.</p></article>
+      </div>
+    </section>
+
+    <section class="section process">
+      <div class="section-head"><div><h2>Как проходит работа</h2></div><p>От первого разговора до проверки каждого ракурса вместе с вами.</p></div>
+      <div class="process-grid">
+<article class="process-card active"><img class="process-icon" src="./assets/figma/process-icon-1.svg" alt="" aria-hidden="true"><img class="process-card-mobile-image" src="./assets/figma/process-card-mobile.jpg" alt="" aria-hidden="true"><h3>01. Обсуждаем<br>с вами задачу</h3><p>Уточняем объект, зоны контроля,<br>интернет и желаемый срок архива.</p><img class="process-ellipse" src="./assets/figma/process-ellipse-lossless.webp" alt="" aria-hidden="true"><img class="process-camera" src="./assets/figma/process-dome-lossless.webp" alt="Купольная камера видеонаблюдения"></article>
+<article class="process-card"><img class="process-icon" src="./assets/figma/process-icon-2.svg" alt="" aria-hidden="true"><h3>02. Осматриваем<br>объект</h3><p>Проверяем расстояния, питание, маршруты кабеля и места установки.</p></article>
+<article class="process-card"><img class="process-icon" src="./assets/figma/process-icon-3.svg" alt="" aria-hidden="true"><h3>03. Готовим<br>схему и смету</h3><p>Показываем расположение камер, состав системы и окончательную стоимость.</p></article>
+<article class="process-card"><img class="process-icon" src="./assets/figma/process-icon-4.svg" alt="" aria-hidden="true"><h3>04. Монтируем<br>и настраиваем</h3><p>Устанавливаем оборудование, настраиваем запись, уведомления и телефон.</p></article>
+<article class="process-card"><img class="process-icon" src="./assets/figma/process-icon-5.svg" alt="" aria-hidden="true"><h3>05. Проверяем<br>результат</h3><p>Вместе смотрим каждый ракурс днем и ночью, показываем работу архива.</p></article>
+      </div>
+      <details class="price-note"><summary><img class="price-note-icon" src="./assets/figma/price-note-info.svg" alt="" aria-hidden="true">Что не входит<br class="price-note-mobile-break"> в базовую цену? <span>+</span></summary><p>Высотные работы выше 3 метров, штробление, восстановление отделки, нестандартные металлоконструкции и мобильный интернет оплачиваются отдельно после согласования.</p></details>
+    </section>
+
+{{component:projects}}
+
+{{component:reviews}}
+
+    <section class="section about about-feature">
+      <div class="about-copy"><span class="about-kicker">О компании</span><h2>Одна команда<br>отвечает за проект,<br>монтаж и настройку</h2><p>Алерон устанавливает видеонаблюдение в Казани и пригороде. Мы не<br>продаем камеры отдельно от задачи: сначала определяем, что должно быть<br>видно, затем проектируем систему и проверяем результат после монтажа</p><a class="btn btn-red about-cta-desktop" href="/about/">Подробнее о компании <span>→</span></a><a class="btn btn-red about-cta-mobile" href="#final-form">Получить расчет <span>→</span></a></div>
+      <div class="stats-cloud" id="about"><div><strong>2021</strong><span>работаем<br>с этого года</span></div><div><strong>340+</strong><span>объектов<br>установлено</span></div><div class="red"><strong>2</strong><span>монтажные<br>бригады</span></div><div><strong>12</strong><span>месяцев<br>гарантии</span></div></div>
+    </section>
+
+{{component:faq}}
+
+{{component:lead-form}}
+  </main>
+
+{{component:footer}}
+</body>
+</html>
