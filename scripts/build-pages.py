@@ -1,0 +1,72 @@
+#!/usr/bin/env python3
+"""Сборка страниц сайта из общих HTML-компонентов."""
+from pathlib import Path
+import re
+import sys
+
+ROOT = Path(__file__).resolve().parent.parent
+PATTERN = re.compile(r'\{\{component:([a-z][a-z0-9-]*)\}\}')
+PAGES = {
+    'prices': ('src/prices.html', 'prices/index.html', None, '#final-form'),
+    'catalog': ('src/catalog.html', 'komplekty-videonablyudeniya/index.html', '/komplekty-videonablyudeniya/', '#final-form'),
+    'home': ('src/home.html', 'index.html', '/', '#calculate'),
+    'about': ('src/about.html', 'about/index.html', None, '#final-form'),
+    'intercom': ('src/intercom.html', 'videodomofon-dlya-chastnogo-doma/index.html', '/videodomofon-dlya-chastnogo-doma/', '#final-form'),
+    'surveillance': ('src/surveillance.html', 'videonablyudenie-dlya-chastnogo-doma/index.html', '/videonablyudenie-dlya-chastnogo-doma/', '#final-form'),
+}
+REQUIRED = {'header', 'footer', 'lead-form'}
+
+
+def render(name):
+    source, _, active, cta = PAGES[name]
+    template = (ROOT / source).read_text(encoding='utf-8')
+    components = PATTERN.findall(template)
+    if not REQUIRED.issubset(components) or len(components) != len(set(components)):
+        raise ValueError(f'{source}: общие компоненты отсутствуют или повторяются')
+
+    def insert(match):
+        component = match.group(1)
+        path = ROOT / 'src/components' / (component + '.html')
+        html = path.read_text(encoding='utf-8').removesuffix('\n')
+        if component == 'header':
+            html = html.replace('href="/" class="active">Главная', 'href="/">Главная')
+            if active:
+                html = html.replace(f'<a href="{active}">', f'<a href="{active}" class="active" aria-current="page">', 1)
+            html = html.replace('href="#calculate"', f'href="{cta}"')
+        return html
+
+    result = PATTERN.sub(insert, template)
+    if '{{component:' in result:
+        raise ValueError(f'{source}: осталась необработанная вставка')
+    return result
+
+
+def main():
+    args = set(sys.argv[1:]); check = '--check' in args
+    names = [name for name in PAGES if not args - {'--check'} or name in args]
+    if args - {'--check'} - PAGES.keys():
+        raise ValueError('Неизвестная страница')
+    stale = []
+    for name in names:
+        target = ROOT / PAGES[name][1]
+        result = render(name)
+        if check:
+            if not target.exists() or target.read_text(encoding='utf-8') != result:
+                stale.append(str(target.relative_to(ROOT)))
+        else:
+            target.write_text(result, encoding='utf-8')
+            print(f'Собрана: {target.relative_to(ROOT)}')
+    if stale:
+        print('Не соответствуют исходникам: ' + ', '.join(stale), file=sys.stderr)
+        return 1
+    if check:
+        print('Страницы соответствуют исходникам')
+    return 0
+
+
+if __name__ == '__main__':
+    try:
+        sys.exit(main())
+    except (OSError, ValueError) as error:
+        print(error, file=sys.stderr)
+        sys.exit(1)

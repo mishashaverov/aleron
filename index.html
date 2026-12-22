@@ -11,13 +11,13 @@
 </head>
 <body data-page="home">
   <header class="site-header" id="top">
-    <a class="logo" href="/" aria-label="Алерон, на главную"><img src="./assets/logo_black.svg" alt="Алерон"></a>
+    <a class="logo" href="/" aria-label="Алерон, на главную"><img src="/assets/logo_black.svg" alt="Алерон"></a>
     <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true" inert>
-      <button class="drawer-close" type="button" aria-label="Закрыть меню"><img src="./assets/close.svg" alt="" aria-hidden="true"></button>
-      <nav aria-label="Основная навигация" class="main-nav"><a href="/" class="active">Главная</a><a href="/videonablyudenie-dlya-chastnogo-doma/">Видеонаблюдение</a><a href="/videodomofon-dlya-chastnogo-doma/">Видеодомофоны</a><a href="/komplekty-videonablyudeniya/">Подбор решения</a><a href="/projects/">Проекты</a><a href="/articles/">Статьи</a><a href="/contacts/">Контакты</a></nav>
-      <div class="drawer-actions"><a class="header-messenger" href="/" title="MAX — на главную" aria-label="MAX — на главную"><img src="/assets/max.svg" alt="MAX"></a><a class="header-phone" href="tel:+78435551427">+7 (843) 555-14-27</a><a class="btn btn-dark header-cta" href="#calculate">Получить расчет <img class="header-cta-arrow" src="./assets/header-arrow.svg" alt="" aria-hidden="true"></a></div>
+      <button class="drawer-close" type="button" aria-label="Закрыть меню"><img src="/assets/close.svg" alt="" aria-hidden="true"></button>
+      <nav aria-label="Основная навигация" class="main-nav"><a href="/" class="active" aria-current="page">Главная</a><a href="/videonablyudenie-dlya-chastnogo-doma/">Видеонаблюдение</a><a href="/videodomofon-dlya-chastnogo-doma/">Видеодомофоны</a><a href="/komplekty-videonablyudeniya/">Подбор решения</a><a href="/projects/">Проекты</a><a href="/articles/">Статьи</a><a href="/contacts/">Контакты</a></nav>
+      <div class="drawer-actions"><a class="header-messenger" href="/" title="MAX — на главную" aria-label="MAX — на главную"><img src="/assets/max.svg" alt="MAX"></a><a class="header-phone" href="tel:+78435551427">+7 (843) 555-14-27</a><a class="btn btn-dark header-cta" href="#calculate">Получить расчет <img class="header-cta-arrow" src="/assets/header-arrow.svg" alt="" aria-hidden="true"></a></div>
     </div>
-    <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false"><img src="./assets/hamburger-lg.svg" alt="" aria-hidden="true"></button>
+    <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false"><img src="/assets/hamburger-lg.svg" alt="" aria-hidden="true"></button>
   </header>
 
   <main>
@@ -127,8 +127,8 @@
       <div class="section-head"><div><h2>Примеры работ</h2></div></div>
       <div class="project-grid horizontal-mobile">
         <a class="project-card" href="/projects/dom-180m2-osinovo/"><div class="project-image"><img src="./assets/project-house.webp" alt="Дом в Осиново с шестью камерами"><span>Частный дом</span></div><h3>Дом 180 м²<br>в Осиново</h3><p>6 камер • монтаж за 1 день • архив 14 дней</p><span class="btn btn-outline">Подробнее <span>→</span></span></a>
-        <a class="project-card" href="/projects/dom-180m2-osinovo/"><div class="project-image"><img src="./assets/project-build.webp" alt="Дача в Столбище с четырьмя камерами"><span>Дача</span></div><h3>Дача<br>в Столбище</h3><p>4 камеры • 4G • удаленный доступ</p><span class="btn btn-outline">Подробнее <span>→</span></span></a>
-        <a class="project-card" href="/projects/dom-180m2-osinovo/"><div class="project-image"><img src="./assets/project-intercom.webp" alt="Дом в Салмачах с восемью камерами"><span>Периметр</span></div><h3>Дом<br>в Салмачах</h3><p>8 камер • периметр • архив 30 дней</p><span class="btn btn-outline">Подробнее <span>→</span></span></a>
+        <article class="project-card"><div class="project-image"><img src="./assets/project-build.webp" alt="Дача в Столбище с четырьмя камерами"><span>Дача</span></div><h3>Дача<br>в Столбище</h3><p>4 камеры • 4G • удаленный доступ</p><span class="btn btn-outline project-unavailable" aria-disabled="true">Страница готовится</span></article>
+        <article class="project-card"><div class="project-image"><img src="./assets/project-intercom.webp" alt="Дом в Салмачах с восемью камерами"><span>Периметр</span></div><h3>Дом<br>в Салмачах</h3><p>8 камер • периметр • архив 30 дней</p><span class="btn btn-outline project-unavailable" aria-disabled="true">Страница готовится</span></article>
       </div>
       <a class="btn btn-dark projects-all" href="/projects/">Смотреть все проекты <span>→</span></a>
     </section>
@@ -162,13 +162,21 @@
 
     <section class="section final-cta" id="final-form">
       <div><h2>Рассчитаем систему<br>видеонаблюдения<br>для вашего дома</h2><p>Расскажите, что нужно видеть и где расположен объект. Предложим схему, состав оборудования и понятную<br>смету.</p></div>
-      <form class="lead-form" data-lead-form><label><span>Имя</span><input type="text" name="name" autocomplete="name" placeholder="Ввести" required></label><label><span>Телефон</span><input type="tel" name="phone" autocomplete="tel" placeholder="+7 999 000-00-00" required></label><label><span>Где нужна система</span><select name="object_type" required><option>Частный дом</option><option>Дача</option><option>Квартира</option></select></label><label class="wide"><span>Комментарий</span><textarea name="comment" placeholder="Какие зоны вы хотите видеть" required></textarea></label><label class="consent"><input type="checkbox" name="consent" required><i><img src="./assets/figma/Check_Big.svg" alt="" aria-hidden="true"></i><span>Согласен на обработку персональных данных</span></label><button class="btn btn-dark" type="submit">Получить расчет <span>→</span></button><p class="lead-form-status" role="status" aria-live="polite" hidden></p></form>
+      <form class="lead-form" data-lead-form><label><span>Имя</span><input type="text" name="name" autocomplete="name" placeholder="Ввести" required></label><label><span>Телефон</span><input type="tel" name="phone" autocomplete="tel" placeholder="+7 999 000-00-00" required></label><label><span>Где нужна система</span><select name="object_type" required><option>Частный дом</option><option>Дача</option><option>Квартира</option></select></label><label class="wide"><span>Комментарий</span><textarea name="comment" placeholder="Какие зоны вы хотите видеть" required></textarea></label><label class="consent"><input type="checkbox" name="consent" required><i><img src="/assets/figma/Check_Big.svg" alt="" aria-hidden="true"></i><span>Согласен на обработку персональных данных</span></label><button class="btn btn-dark" type="submit">Получить расчет <span>→</span></button><p class="lead-form-status" role="status" aria-live="polite" hidden></p></form>
     </section>
   </main>
 
+    <details class="site-index">
+      <summary>Все страницы сайта <span aria-hidden="true">⌄</span></summary>
+      <nav aria-label="Все страницы сайта" class="site-index-grid">
+        <div><h2>Компания и услуги</h2><a href="/about/">О компании</a><a href="/prices/">Цены</a><a href="/contacts/">Контакты</a><a href="/proektirovanie-videonablyudeniya/">Проектирование</a><a href="/obsluzhivanie-videonablyudeniya/">Обслуживание</a></div>
+        <div><h2>Видеонаблюдение</h2><a href="/videonablyudenie-dlya-chastnogo-doma/">Для частного дома</a><a href="/videodomofon-dlya-chastnogo-doma/">Видеодомофоны</a><a href="/videonablyudenie-dlya-dachi/">Для дачи</a><a href="/videonablyudenie-dlya-kvartiry/">Для квартиры</a><a href="/ip-videonablyudenie/">IP-видеонаблюдение</a><a href="/wifi-videonablyudenie/">Wi-Fi-видеонаблюдение</a><a href="/ulichnoe-videonablyudenie/">Уличное видеонаблюдение</a><a href="/videonablyudenie-s-sim-kartoy-4g/">С SIM-картой 4G</a><a href="/videonablyudenie-s-dostupom-s-telefona/">С доступом с телефона</a><a href="/videonablyudenie-vhod-vezd-dvor/">Вход, въезд и двор</a><a href="/videonablyudenie-zelenodolsk/">В Зеленодольске</a></div>
+        <div><h2>Комплекты и материалы</h2><a href="/komplekty-videonablyudeniya/">Все комплекты</a><a href="/komplekty-videonablyudeniya/dlya-doma-6-kamer/">Комплект на 6 камер</a><a href="/projects/">Проекты</a><a href="/projects/dom-180m2-osinovo/">Дом в Осиново</a><a href="/articles/">Статьи</a><a href="/articles/skolko-kamer-nuzhno-dlya-chastnogo-doma/">Сколько камер нужно для дома</a></div>
+      </nav>
+    </details>
   <footer class="site-footer" id="contacts">
     <div class="footer-grid">
-      <div class="footer-brand"><img src="./assets/logo_white_2.svg" alt="Алерон"><p>Видеонаблюдение для частных домов<br>Казань и пригород</p></div>
+      <div class="footer-brand"><img src="/assets/logo_white_2.svg" alt="Алерон"><p>Видеонаблюдение для частных домов<br>Казань и пригород</p></div>
       <nav aria-label="Разделы сайта" class="footer-links"><a href="/videonablyudenie-dlya-chastnogo-doma/">Видеонаблюдение</a><a href="/komplekty-videonablyudeniya/">Комплекты</a><a href="/projects/">Проекты</a><a href="/articles/">Статьи</a></nav>
       <div class="footer-contact"><a class="footer-phone" href="tel:+78435551427">+7 (843) 555-14-27</a><a href="mailto:hello@aleron-kazan.ru">hello@aleron-kazan.ru</a><p>Ежедневно, 9:00–20:00</p></div>
     </div>

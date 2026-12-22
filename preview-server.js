@@ -15,7 +15,8 @@ const types = {'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-
 http.createServer((req, res) => {
   const pathname = decodeURIComponent((req.url || '/').split('?')[0]);
   const target = pathname === '/' ? '/index.html' : pathname;
-  const file = path.resolve(root, `.${target}`);
+  let file = path.resolve(root, `.${target}`);
+  if (fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file, 'index.html');
   if (!file.startsWith(root) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) {
     res.writeHead(404); res.end('Not found'); return;
   }

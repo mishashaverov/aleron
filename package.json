@@ -1,1 +1,7 @@
-{"scripts":{"dev":"node preview-server.js"}}
+{
+  "scripts": {
+    "dev": "node preview-server.js",
+    "build": "python3 scripts/build-pages.py",
+    "build:check": "python3 scripts/build-pages.py --check"
+  }
+}

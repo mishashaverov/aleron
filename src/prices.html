@@ -1,0 +1,56 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Цены на монтаж и настройку видеонаблюдения в Казани. Предварительный расчет системы для дома, дачи или квартиры."><title>Цены на видеонаблюдение в Казани — Алерон</title><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/prices/prices.css"><script src="/app.js?rev=23" defer></script><script src="/prices/calculator.js" defer></script></head><body>{{component:header}}<main class="prices-main"><nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="/">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Цены на установку видеонаблюдения</span></nav><h1>Цены на видеонаблюдение</h1><div class="prices-table"><table><thead><tr><th scope="col">Название услуги</th><th scope="col">Цена</th></tr></thead><tbody><tr><td>Монтаж и подключение внутренней камеры</td><td>от 2 900 ₽</td></tr><tr><td>Монтаж и подключение уличной камеры до 3 м</td><td>от 3 500 ₽</td></tr><tr><td>Монтаж камеры выше 3 м</td><td>от 5 500 ₽</td></tr><tr><td>Прокладка кабеля открытым способом</td><td>от 180 ₽/м</td></tr><tr><td>Установка и настройка регистратора</td><td>от 5 000 ₽</td></tr><tr><td>Установка PoE-коммутатора</td><td>от 2 500 ₽</td></tr><tr><td>Настройка доступа с телефона</td><td>от 2 500 ₽</td></tr><tr><td>Установка 4G-роутера</td><td>от 3 500 ₽</td></tr><tr><td>Диагностика системы</td><td>от 2 500 ₽</td></tr><tr><td>Проектирование системы</td><td>от 7 500 ₽</td></tr></tbody></table></div><section class="prices-estimate"><h2>Рассчитайте стоимость<br>видеонаблюдения</h2><form class="calculator prices-calculator" data-calculator>
+  <div class="calculator-controls">
+    <fieldset class="calc-field">
+      <legend>Где нужна система</legend>
+      <div class="choice-row choice-row--three">
+        <label class="choice-pill"><input type="radio" name="object" value="Частный дом" checked><span>Частный дом</span></label>
+        <label class="choice-pill"><input type="radio" name="object" value="Дача"><span>Дача</span></label>
+        <label class="choice-pill"><input type="radio" name="object" value="Квартира"><span>Квартира</span></label>
+      </div>
+    </fieldset>
+    <div class="calc-range-card">
+      <div class="calc-label"><label for="camera-count">Количество камер</label><output data-camera-value for="camera-count">6 камер</output></div>
+      <input id="camera-count" type="range" name="cameras" min="2" max="8" step="1" value="6">
+      <div class="calc-scale"><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span></div>
+    </div>
+    <fieldset class="calc-field">
+      <legend>Тип камер</legend>
+      <div class="choice-row choice-row--three">
+        <label class="choice-pill"><input type="radio" name="type" value="Внутренние"><span>Внутренние</span></label>
+        <label class="choice-pill"><input type="radio" name="type" value="Уличные" checked><span>Уличные</span></label>
+        <label class="choice-pill"><input type="radio" name="type" value="Смешанные"><span>Смешанные</span></label>
+      </div>
+    </fieldset>
+    <fieldset class="calc-field">
+      <legend>Подключение к интернету</legend>
+      <div class="choice-row choice-row--two">
+        <label class="choice-pill"><input type="radio" name="internet" value="Есть" checked><span>Проводной интернет</span></label>
+        <label class="choice-pill"><input type="radio" name="internet" value="Нужен 4G"><span>SIM-карта и 4G</span></label>
+      </div>
+    </fieldset>
+    <div class="calc-range-card">
+      <div class="calc-label"><label for="archive-days">Срок хранения записей</label><output data-archive-value for="archive-days">14 дней</output></div>
+      <input id="archive-days" type="range" name="archive" min="7" max="30" step="1" value="14">
+      <div class="calc-scale calc-scale--archive"><span>7 дней</span><span>14 дней</span><span>30 дней</span></div>
+    </div>
+    <label class="calc-switch">
+      <input type="checkbox" name="height" value="Да">
+      <span aria-hidden="true"><i></i></span>
+      <b>Нужен монтаж выше 3 метров<small>Учтем лестницы, страховку и сложность установки</small></b>
+    </label>
+  </div>
+  <aside class="calculator-result" aria-live="polite">
+    <p class="calculator-kicker">Предварительная стоимость</p>
+    <strong data-calculator-price>99 900 ₽</strong>
+    <p data-calculator-result>Частный дом, 6 уличных IP-камер, архив 14 дней, проводной интернет.</p>
+    <div class="calculator-breakdown" data-calculator-breakdown></div>
+    <ul class="calculator-includes">
+      <li><img src="/assets/figma-prices/check.svg" alt="">Оборудование и расходные материалы</li>
+      <li><img src="/assets/figma-prices/check.svg" alt="">Монтаж и настройка системы</li>
+      <li><img src="/assets/figma-prices/check.svg" alt="">Доступ к камерам с телефона</li>
+      <li><img src="/assets/figma-prices/check.svg" alt="">Гарантия на монтаж 12 месяцев</li>
+    </ul>
+    <a class="btn btn-red" href="#final-form">Получить точную смету <span>→</span></a>
+    <small>Точную стоимость фиксируем после осмотра объекта и согласования схемы.</small>
+  </aside>
+</form></section>{{component:lead-form}}</main>{{component:footer}}</body></html>

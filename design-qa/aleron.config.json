@@ -26,7 +26,8 @@
       },
       "includeExtraDomNodes": false
     },
-    "actualDir": "actual"
+    "actualDir": "actual",
+    "designSpec": "design.spec.json"
   },
   "correction": {
     "maxIterations": 2,

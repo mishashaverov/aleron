@@ -1,0 +1,22 @@
+{
+  "tool": "pixel-diff",
+  "referencePath": "design-qa/prices/reference.png",
+  "actualPath": "design-qa/prices/actual.png",
+  "dimensions": {
+    "reference": [
+      1440,
+      2499
+    ],
+    "actual": [
+      1440,
+      2499
+    ]
+  },
+  "threshold": 0.1,
+  "maxMismatchRatio": 0,
+  "includeAA": false,
+  "mismatchPixels": 533859,
+  "totalPixels": 3598560,
+  "mismatchRatio": 0.1483535080698946,
+  "pass": false
+}

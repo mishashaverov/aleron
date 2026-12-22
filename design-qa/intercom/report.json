@@ -1,0 +1,22 @@
+{
+  "tool": "pixel-diff",
+  "referencePath": "design-qa/intercom/reference.png",
+  "actualPath": "design-qa/intercom/actual.png",
+  "dimensions": {
+    "reference": [
+      1440,
+      4814
+    ],
+    "actual": [
+      1440,
+      4814
+    ]
+  },
+  "threshold": 0.1,
+  "maxMismatchRatio": 0,
+  "includeAA": false,
+  "mismatchPixels": 1083976,
+  "totalPixels": 6932160,
+  "mismatchRatio": 0.1563691547800397,
+  "pass": false
+}

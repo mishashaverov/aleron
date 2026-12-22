@@ -1,0 +1,22 @@
+{
+  "tool": "pixel-diff",
+  "referencePath": "design-qa/three-pages/surveillance-reference.png",
+  "actualPath": "design-qa/three-pages/surveillance-actual.png",
+  "dimensions": {
+    "reference": [
+      1440,
+      5169
+    ],
+    "actual": [
+      1440,
+      5169
+    ]
+  },
+  "threshold": 0.1,
+  "maxMismatchRatio": 0,
+  "includeAA": false,
+  "mismatchPixels": 1111863,
+  "totalPixels": 7443360,
+  "mismatchRatio": 0.1493764912620107,
+  "pass": false
+}

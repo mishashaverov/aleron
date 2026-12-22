@@ -1,0 +1,22 @@
+{
+  "tool": "pixel-diff",
+  "referencePath": "design-qa/three-pages/about-reference.png",
+  "actualPath": "design-qa/three-pages/about-actual.png",
+  "dimensions": {
+    "reference": [
+      1440,
+      3594
+    ],
+    "actual": [
+      1440,
+      3594
+    ]
+  },
+  "threshold": 0.1,
+  "maxMismatchRatio": 0,
+  "includeAA": false,
+  "mismatchPixels": 550808,
+  "totalPixels": 5175360,
+  "mismatchRatio": 0.10642892475112842,
+  "pass": false
+}

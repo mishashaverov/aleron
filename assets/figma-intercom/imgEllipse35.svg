@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="502.357" height="701.327" viewBox="0 0 502.357 701.327" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-11" y="-11" width="524.357" height="723.327"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(5.5px);clip-path:url(#bgblur_0_0_275_clip_path);height:100%;width:100%"></div></foreignObject><ellipse id="Ellipse 35" data-figma-bg-blur-radius="11" cx="251.178" cy="350.664" rx="251.178" ry="350.664" fill="url(#paint0_linear_0_275)" fill-opacity="0.61"/>
+<defs>
+<clipPath id="bgblur_0_0_275_clip_path" transform="translate(11 11)"><ellipse cx="251.178" cy="350.664" rx="251.178" ry="350.664"/>
+</clipPath><linearGradient id="paint0_linear_0_275" x1="274.687" y1="61.5561" x2="58.9791" y2="551.9" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#E9153B"/>
+</linearGradient>
+</defs>
+</svg>
