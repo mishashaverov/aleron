@@ -10,7 +10,7 @@ const valueAfter = (name, fallback) => {
 const host = valueAfter('--host', '0.0.0.0');
 const port = Number(valueAfter('--port', '4173'));
 const root = __dirname;
-const types = {'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.webp':'image/webp','.woff2':'font/woff2'};
+const types = {'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.svg':'image/svg+xml','.webp':'image/png','.webp':'image/webp','.woff2':'font/woff2'};
 
 http.createServer((req, res) => {
   const pathname = decodeURIComponent((req.url || '/').split('?')[0]);
