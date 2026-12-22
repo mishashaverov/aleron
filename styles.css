@@ -1175,3 +1175,10 @@ main > .section.final-cta{margin-bottom:64px!important}
 .project-unavailable,.catalog-unavailable,.sv-disabled-link{cursor:default;opacity:.5;pointer-events:none}.sv-disabled-link{font-size:inherit;color:#888;text-decoration:none}
 
 .nav-disabled{font-size:14px;color:#777;opacity:.5;cursor:default}.footer-links .nav-disabled{font-size:16px;line-height:1.5}.hero-visual{background-image:url('./assets/home-hero.webp')}@media(max-width:760px){.hero-visual{background-image:url('./assets/home-hero.webp')}}.about-feature{background-image:linear-gradient(90deg,rgba(0,0,0,.58),rgba(0,0,0,.04) 70%),url('./assets/home-about.webp')}@media(max-width:760px){.about-feature{background-image:linear-gradient(90deg,rgba(0,0,0,.58),rgba(0,0,0,.04) 70%),url('./assets/home-about.webp')}}
+
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:page-out .16s ease both}
+::view-transition-new(root){animation:page-in .3s cubic-bezier(.2,.7,.25,1) both}
+@keyframes page-in{from{opacity:.82;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes page-out{to{opacity:.92}}
+@media(prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none}}

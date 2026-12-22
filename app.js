@@ -26,7 +26,7 @@ mobileTypography.addEventListener('change',()=>scanText(document.body));
 new MutationObserver(records=>records.forEach(record=>{if(record.type==='characterData')syncTextNode(record.target);record.addedNodes?.forEach(node=>{if(node.nodeType===Node.TEXT_NODE)syncTextNode(node);else if(node.nodeType===Node.ELEMENT_NODE)scanText(node)})})).observe(document.body,{childList:true,characterData:true,subtree:true});
 
 
-const revealTargets=document.querySelectorAll('main > .section > *, .hero-copy, .hero-trust');
+const revealTargets=document.querySelectorAll('main > *, main > section, main > .section > *, main > div > section, .hero-copy, .hero-trust');
 if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
  revealTargets.forEach((element,index)=>{element.dataset.reveal='';element.style.setProperty('--reveal-delay',`${Math.min(index%3,2)*70}ms`)});
  const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');revealObserver.unobserve(entry.target)}}),{threshold:.12,rootMargin:'0px 0px -8% 0px'});
