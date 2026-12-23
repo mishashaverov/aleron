@@ -7,6 +7,7 @@ import sys
 ROOT = Path(__file__).resolve().parent.parent
 PATTERN = re.compile(r'\{\{component:([a-z][a-z0-9-]*)\}\}')
 PAGES = {
+    'articles': ('src/articles.html', 'articles/index.html', None, '#final-form'),
     'projects': ('src/projects.html', 'projects/index.html', None, '#final-form'),
     'contacts': ('src/contacts.html', 'contacts/index.html', None, '#final-form'),
     'kit-detail': ('src/kit-detail.html', 'komplekty-videonablyudeniya/dlya-doma-6-kamer/index.html', '/komplekty-videonablyudeniya/', '#final-form'),
