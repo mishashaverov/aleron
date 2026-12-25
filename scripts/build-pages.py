@@ -9,6 +9,7 @@ from case_renderer import render_case
 ROOT = Path(__file__).resolve().parent.parent
 PATTERN = re.compile(r'\{\{component:([a-z][a-z0-9-]*)\}\}')
 PAGES = {
+    'pages': ('src/pages.html', 'pages/index.html', None, '#final-form'),
     'zelenodolsk': ('src/zelenodolsk.html', 'videonablyudenie-zelenodolsk/index.html', '/videonablyudenie-dlya-chastnogo-doma/', '#final-form'),
     'outdoor': ('src/outdoor.html', 'ulichnoe-videonablyudenie/index.html', '/videonablyudenie-dlya-chastnogo-doma/', '#final-form'),
     'case-osinovo': ('src/cases/osinovo.json', 'projects/dom-180m2-osinovo/index.html', '/projects/', '#final-form'),
@@ -25,6 +26,18 @@ PAGES = {
     'surveillance': ('src/surveillance.html', 'videonablyudenie-dlya-chastnogo-doma/index.html', '/videonablyudenie-dlya-chastnogo-doma/', '#final-form'),
 }
 REQUIRED = {'header', 'footer', 'lead-form'}
+LEGACY_FOOTER_PAGES = (
+    'ip-videonablyudenie/index.html',
+    'obsluzhivanie-videonablyudeniya/index.html',
+    'proektirovanie-videonablyudeniya/index.html',
+    'videonablyudenie-dlya-dachi/index.html',
+    'videonablyudenie-dlya-kvartiry/index.html',
+    'videonablyudenie-s-dostupom-s-telefona/index.html',
+    'videonablyudenie-s-sim-kartoy-4g/index.html',
+    'videonablyudenie-vhod-vezd-dvor/index.html',
+    'wifi-videonablyudenie/index.html',
+)
+FOOTER_PATTERN = re.compile(r'<footer class="site-footer"(?: [^>]*)?>.*?</footer>', re.DOTALL)
 
 
 def render(name):
@@ -51,6 +64,14 @@ def render(name):
     return result
 
 
+def render_legacy_footer(path):
+    html = path.read_text(encoding='utf-8')
+    if len(FOOTER_PATTERN.findall(html)) != 1:
+        raise ValueError(f'{path}: футер не найден или повторяется')
+    footer = (ROOT / 'src/components/footer.html').read_text(encoding='utf-8').strip()
+    return FOOTER_PATTERN.sub(footer, html, count=1)
+
+
 def main():
     args = set(sys.argv[1:]); check = '--check' in args
     names = [name for name in PAGES if not args - {'--check'} or name in args]
@@ -66,6 +87,16 @@ def main():
         else:
             target.write_text(result, encoding='utf-8')
             print(f'Собрана: {target.relative_to(ROOT)}')
+    if not args - {'--check'}:
+        for name in LEGACY_FOOTER_PAGES:
+            target = ROOT / name
+            result = render_legacy_footer(target)
+            if check:
+                if target.read_text(encoding='utf-8') != result:
+                    stale.append(name)
+            elif target.read_text(encoding='utf-8') != result:
+                target.write_text(result, encoding='utf-8')
+                print(f'Обновлён футер: {name}')
     if stale:
         print('Не соответствуют исходникам: ' + ', '.join(stale), file=sys.stderr)
         return 1
