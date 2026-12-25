@@ -44,7 +44,8 @@ def render(name):
     source, _, active, cta = PAGES[name]
     template = (render_case(source) if source.startswith('src/cases/') else render_article(source)) if source.endswith('.json') else (ROOT / source).read_text(encoding='utf-8')
     components = PATTERN.findall(template)
-    if not REQUIRED.issubset(components) or len(components) != len(set(components)):
+    required = {'header', 'footer'} if name == 'pages' else REQUIRED
+    if not required.issubset(components) or len(components) != len(set(components)):
         raise ValueError(f'{source}: общие компоненты отсутствуют или повторяются')
 
     def insert(match):
