@@ -4,10 +4,12 @@ from pathlib import Path
 import re
 import sys
 from article_renderer import render_article
+from case_renderer import render_case
 
 ROOT = Path(__file__).resolve().parent.parent
 PATTERN = re.compile(r'\{\{component:([a-z][a-z0-9-]*)\}\}')
 PAGES = {
+    'case-osinovo': ('src/cases/osinovo.json', 'projects/dom-180m2-osinovo/index.html', None, '#final-form'),
     'article-six-cameras': ('src/articles/skolko-kamer.json', 'articles/skolko-kamer-nuzhno-dlya-chastnogo-doma/index.html', None, '#final-form'),
     'articles': ('src/articles.html', 'articles/index.html', None, '#final-form'),
     'projects': ('src/projects.html', 'projects/index.html', None, '#final-form'),
@@ -25,7 +27,7 @@ REQUIRED = {'header', 'footer', 'lead-form'}
 
 def render(name):
     source, _, active, cta = PAGES[name]
-    template = render_article(source) if source.endswith('.json') else (ROOT / source).read_text(encoding='utf-8')
+    template = (render_case(source) if source.startswith('src/cases/') else render_article(source)) if source.endswith('.json') else (ROOT / source).read_text(encoding='utf-8')
     components = PATTERN.findall(template)
     if not REQUIRED.issubset(components) or len(components) != len(set(components)):
         raise ValueError(f'{source}: общие компоненты отсутствуют или повторяются')
