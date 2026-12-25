@@ -9,6 +9,7 @@ from case_renderer import render_case
 ROOT = Path(__file__).resolve().parent.parent
 PATTERN = re.compile(r'\{\{component:([a-z][a-z0-9-]*)\}\}')
 PAGES = {
+    'outdoor': ('src/outdoor.html', 'ulichnoe-videonablyudenie/index.html', '/videonablyudenie-dlya-chastnogo-doma/', '#final-form'),
     'case-osinovo': ('src/cases/osinovo.json', 'projects/dom-180m2-osinovo/index.html', None, '#final-form'),
     'article-six-cameras': ('src/articles/skolko-kamer.json', 'articles/skolko-kamer-nuzhno-dlya-chastnogo-doma/index.html', None, '#final-form'),
     'articles': ('src/articles.html', 'articles/index.html', None, '#final-form'),
