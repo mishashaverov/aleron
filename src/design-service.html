@@ -6,36 +6,58 @@
   <meta name="description" content="Проектирование видеонаблюдения для частного дома в Казани: зоны обзора, схема камер и кабелей, спецификация оборудования и смета до монтажа.">
   <title>Проектирование видеонаблюдения в Казани — Алерон</title>
   <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/videonablyudenie-dlya-chastnogo-doma/surveillance.css">
+  <link rel="stylesheet" href="/projects/case-template.css">
+  <link rel="stylesheet" href="/ulichnoe-videonablyudenie/outdoor.css">
   <link rel="stylesheet" href="/services/service-pages.css">
   <script src="/app.js?rev=24" defer></script>
 </head>
 <body>
 {{component:header}}
-<main class="sp-main">
-  <nav class="breadcrumbs sp-breadcrumbs" aria-label="Хлебные крошки"><a href="/">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Проектирование видеонаблюдения</span></nav>
-  <section class="sp-hero" aria-labelledby="page-title">
-    <div class="sp-hero-copy"><h1 id="page-title">Проектирование видеонаблюдения</h1><p class="sp-offer">Инженерный проект до монтажа</p><p>Определяем задачи каждой камеры, проверяем обзор на плане, рассчитываем кабельные линии и архив. До покупки оборудования вы видите схему, состав системы и смету.</p><a class="btn btn-red" href="#final-form">Заказать проект <span>→</span></a></div>
-    <img class="sp-hero-image" src="/assets/hero-house.webp" alt="Монтаж камеры на частном доме" width="1672" height="941" fetchpriority="high">
-  </section>
+<main class="surveillance service-rebuild service-design">
+  <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="/">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Проектирование видеонаблюдения</span></nav>
+  <section class="sv-hero" aria-labelledby="page-title"><div><h1 id="page-title">Проектирование <br>видеонаблюдения</h1><p class="service-offer">Инженерный проект до монтажа</p><p>Определяем зоны обзора, точки установки и состав системы до покупки оборудования.</p><a class="btn btn-red" href="#final-form">Обсудить проект <span>→</span></a></div></section>
 
-  <section class="sp-section" aria-labelledby="zones-title"><div class="sp-heading"><h2 id="zones-title">Что нужно определить до покупки</h2><p>Сначала фиксируем зоны и нужную детализацию кадра. Количество камер зависит от задачи, а не только от площади участка.</p></div><div class="sp-zones">
-    <article><h3>Вход в дом</h3><p>Лицо посетителя и момент входа.</p></article>
-    <article><h3>Калитка и ворота</h3><p>Подход человека, автомобиль и направление движения.</p></article>
-    <article><h3>Парковка</h3><p>Машина и пространство вокруг неё днём и ночью.</p></article>
-    <article><h3>Двор</h3><p>Общий обзор территории и важных проходов.</p></article>
-    <article><h3>Периметр</h3><p>Участки вдоль забора и возможные слепые зоны.</p></article>
-    <article><h3>Задняя часть дома</h3><p>Дополнительные входы, терраса и хозяйственные постройки.</p></article>
+  <section class="sv-section" aria-labelledby="zones-title"><h2 id="zones-title">Что нужно определить <br>до покупки</h2><p class="service-section-intro">Для каждой зоны заранее задаём требуемую деталь кадра.</p><div class="sv-cards">
+    <article class="sv-card"><img src="/assets/figma-surveillance/imgFrame2043683638.webp" alt="Человек у входа" loading="lazy"><h3>Лицо у входа</h3></article>
+    <article class="sv-card"><img src="/assets/figma-surveillance/imgFrame2043683639.webp" alt="Автомобиль у ворот" loading="lazy"><h3>Автомобиль у ворот</h3></article>
+    <article class="sv-card"><img src="/assets/figma-surveillance/imgFrame2043683640.webp" alt="Парковка ночью" loading="lazy"><h3>Парковка ночью</h3></article>
+    <article class="sv-card"><img src="/assets/figma-surveillance/imgFrame2043683641.webp" alt="Двор" loading="lazy"><h3>Двор</h3></article>
+    <article class="sv-card"><img src="/assets/figma-surveillance/imgFrame2043683642.webp" alt="Задняя часть дома" loading="lazy"><h3>Задняя часть дома</h3></article>
+    <article class="sv-card"><img src="/assets/figma-surveillance/imgFrame2043683643.webp" alt="Участок вдоль забора" loading="lazy"><h3>Периметр</h3></article>
   </div></section>
 
-  <section class="sp-section" aria-labelledby="plan-title"><div class="sp-heading"><h2 id="plan-title">Что проверяем на плане</h2><p>Сопоставляем зоны обзора с реальным расположением дома, въезда и кабельных трасс.</p></div><div class="sp-plan-layout"><figure class="sp-plan" tabindex="0"><svg viewBox="0 0 740 460" role="img" aria-labelledby="plan-svg-title plan-svg-desc" xmlns="http://www.w3.org/2000/svg"><title id="plan-svg-title">Пример схемы размещения камер</title><desc id="plan-svg-desc">Участок с домом, въездом и четырьмя камерами. Красные сектора обозначают зоны обзора входа, ворот, двора и задней части дома.</desc><rect x="12" y="12" width="716" height="436" rx="24" fill="#f5f5f7"/><rect x="43" y="42" width="654" height="376" rx="12" fill="#e9eee9" stroke="#8f9992" stroke-width="2" stroke-dasharray="9 8"/><path d="M43 190H210V280H43" fill="#d5d9de"/><text x="64" y="178" fill="#626b72" font-size="16">Въезд</text><rect x="248" y="110" width="250" height="220" rx="9" fill="#fff" stroke="#555e63" stroke-width="3"/><rect x="498" y="169" width="96" height="112" rx="5" fill="#e1e4e6" stroke="#555e63" stroke-width="3"/><text x="335" y="222" fill="#222" font-size="27" font-weight="700">Дом</text><text x="511" y="230" fill="#555e63" font-size="16">Гараж</text><path d="M250 145 77 80 77 205Z" fill="#e9153b" fill-opacity=".16" stroke="#e9153b" stroke-dasharray="7 6"/><path d="M250 264 75 213 75 367Z" fill="#e9153b" fill-opacity=".16" stroke="#e9153b" stroke-dasharray="7 6"/><path d="M480 130 671 64 671 252Z" fill="#e9153b" fill-opacity=".16" stroke="#e9153b" stroke-dasharray="7 6"/><path d="M475 306 674 241 674 393Z" fill="#e9153b" fill-opacity=".16" stroke="#e9153b" stroke-dasharray="7 6"/><g fill="#e9153b" stroke="#fff" stroke-width="4"><circle cx="250" cy="145" r="13"/><circle cx="250" cy="264" r="13"/><circle cx="480" cy="130" r="13"/><circle cx="475" cy="306" r="13"/></g><g fill="#222" font-size="15"><text x="90" y="97">Вход</text><text x="86" y="352">Ворота</text><text x="611" y="95">Периметр</text><text x="624" y="366">Двор</text></g></svg><span class="sp-scroll-hint">Прокрутите схему вправо, чтобы увидеть все зоны →</span><figcaption>Пример схемы. Точки установки и углы обзора уточняем на объекте.</figcaption></figure><ul class="sp-check-list"><li>Зоны обзора и слепые участки</li><li>Расстояния до входа, ворот и парковки</li><li>Высоту и направление камер</li><li>Длину кабельных линий</li><li>Питание и PoE-бюджет</li><li>Место регистратора и роутера</li></ul></div></section>
+  <section class="sv-section service-plan" aria-labelledby="plan-title"><h2 id="plan-title">Что проверяем на плане</h2><p class="service-section-intro">Проверяем расположение камер, зоны обзора и слепые участки. Ниже — пример схемы из проекта дома в Осиново.</p><div class="ct-plan-grid">
+    {{component:case-diagram}}
+    <ol class="ct-zones">
+      <li><span>1</span><div><h3>Калитка</h3><p>Ракурс и расстояние, на котором видно лицо.</p></div></li>
+      <li><span>2</span><div><h3>Ворота</h3><p>Направление камеры и обзор автомобиля.</p></div></li>
+      <li><span>3</span><div><h3>Парковка</h3><p>Освещение и детализация кадра ночью.</p></div></li>
+      <li><span>4</span><div><h3>Передний двор</h3><p>Перекрытие обзора и слепые участки.</p></div></li>
+      <li><span>5</span><div><h3>Задний двор</h3><p>Места крепления и кабельная трасса.</p></div></li>
+      <li><span>6</span><div><h3>Технический вход</h3><p>Дополнительный проход и расстояние до регистратора.</p></div></li>
+    </ol>
+  </div></section>
 
-  <section class="sp-section" aria-labelledby="process-title"><h2 id="process-title">Как проходит проектирование</h2><ol class="sp-steps"><li><h3>Исходные данные</h3><p>Получаем план участка, фотографии и список того, что нужно видеть.</p></li><li><h3>Проверка на месте</h3><p>Сверяем расстояния, освещение, поверхности для крепления и кабельные маршруты.</p></li><li><h3>Схема камер</h3><p>Размещаем точки, направления и зоны обзора, отмечаем слепые участки.</p></li><li><h3>Расчёт системы</h3><p>Подбираем камеры, питание, регистратор и объём архива.</p></li><li><h3>Согласование</h3><p>Передаём проект, спецификацию и смету; вносим согласованные изменения.</p></li></ol></section>
+  <section class="sv-section" aria-labelledby="process-title"><h2 id="process-title">Как проходит проектирование</h2><div class="od-steps">
+    <article><h3><span>01</span>Исходные данные</h3><ul><li><img src="/assets/figma-outdoor/imgCheck1.svg" alt="">План участка и фотографии</li><li><img src="/assets/figma-outdoor/imgCheck1.svg" alt="">Список нужных зон</li><li><img src="/assets/figma-outdoor/imgCheck1.svg" alt="">Требования к архиву и доступу</li></ul></article>
+    <article><h3><span>02</span>Проверка схемы</h3><ul><li><img src="/assets/figma-outdoor/imgCheck1.svg" alt="">Точки и углы обзора</li><li><img src="/assets/figma-outdoor/imgCheck1.svg" alt="">Свет и расстояния</li><li><img src="/assets/figma-outdoor/imgCheck1.svg" alt="">Кабели и питание</li></ul></article>
+    <article><h3><span>03</span>Согласование</h3><ul><li><img src="/assets/figma-outdoor/imgCheck1.svg" alt="">Состав оборудования</li><li><img src="/assets/figma-outdoor/imgCheck1.svg" alt="">Схема монтажа</li><li><img src="/assets/figma-outdoor/imgCheck1.svg" alt="">Смета и корректировки</li></ul></article>
+  </div></section>
 
-  <section class="sp-section" aria-labelledby="result-title"><h2 id="result-title">Результат</h2><div class="sp-results"><article><h3>Схема</h3><p>Точки камер, направления обзора, кабельные трассы и расположение оборудования.</p></article><article><h3>Спецификация</h3><p>Модели и количество устройств, материалы, питание и расчёт архива.</p></article><article><h3>Смета</h3><p>Оборудование и монтаж по согласованному составу работ.</p></article></div></section>
+  <section class="sv-section" aria-labelledby="result-title"><h2 id="result-title">Результат</h2><div class="sv-config service-result">
+    <article><h3>Схема</h3><p>Камеры, направления обзора, кабельные линии и место оборудования.</p></article>
+    <article><h3>Спецификация</h3><p>Модели и количество устройств, материалы, питание и объём архива.</p></article>
+    <article><h3>Смета</h3><p>Оборудование и монтаж по согласованному составу работ.</p></article>
+  </div></section>
 
-  <section class="sp-section sp-faq" aria-labelledby="faq-title"><h2 id="faq-title">Частые вопросы</h2><div class="sp-faq-list"><details><summary>Можно заказать проект без монтажа?<span aria-hidden="true">+</span></summary><p>Да. Вы получите схему и спецификацию, которые можно передать монтажной организации.</p></details><details><summary>Нужен ли выезд на объект?<span aria-hidden="true">+</span></summary><p>Предварительную схему можно подготовить по плану и фотографиям. Перед финальным проектом проверяем реальные расстояния, свет и кабельные трассы.</p></details><details><summary>Сколько занимает проектирование?<span aria-hidden="true">+</span></summary><p>Проект частного дома обычно готовится за 1–3 рабочих дня после получения исходных данных. Срок уточняем для конкретного объекта.</p></details><details><summary>Можно изменить проект после согласования?<span aria-hidden="true">+</span></summary><p>Да. До монтажа корректируем точки и состав системы после обсуждения с владельцем.</p></details></div></section>
-
-  <section class="section final-cta sp-final" id="final-form"><div><h2>Обсудим проект видеонаблюдения</h2><p>Расскажите, где расположен объект и какие зоны нужно видеть. Уточним исходные данные и состав проекта.</p></div>{{component:service-request-form}}</section>
+  <section class="sv-section" aria-labelledby="faq-title"><h2 id="faq-title">Частые вопросы</h2><div class="sv-faq">
+    <details open><summary><span>01</span><h3>Что нужно для начала проектирования?</h3><i></i></summary><p>План участка или дома, фотографии и список зон, которые нужно контролировать.</p></details>
+    <details><summary><span>02</span><h3>Нужен ли выезд на объект?</h3><i></i></summary><p>Предварительную схему можно подготовить по плану. Перед монтажом проверяем реальные расстояния, свет и кабельные трассы.</p></details>
+    <details><summary><span>03</span><h3>Можно ли изменить схему?</h3><i></i></summary><p>Да. Точки установки и состав системы согласуем до монтажа.</p></details>
+    <details><summary><span>04</span><h3>Что входит в результат?</h3><i></i></summary><p>Схема расположения камер, спецификация оборудования и смета.</p></details>
+  </div></section>
+  <section class="section final-cta" id="final-form"><div><h2>Подготовим проект <br>видеонаблюдения</h2><p>Опишите объект и нужные зоны. Уточним исходные данные для схемы и сметы.</p></div>{{component:service-request-form}}</section>
 </main>
 {{component:footer}}
 </body>

@@ -6,26 +6,47 @@
   <meta name="description" content="Обслуживание и ремонт видеонаблюдения в Казани: диагностика камер, записи, архива и удалённого доступа. Разовый выезд и плановое обслуживание.">
   <title>Обслуживание и ремонт видеонаблюдения в Казани — Алерон</title>
   <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/videonablyudenie-dlya-chastnogo-doma/surveillance.css">
+  <link rel="stylesheet" href="/ulichnoe-videonablyudenie/outdoor.css">
+  <link rel="stylesheet" href="/prices/prices.css">
+  <link rel="stylesheet" href="/videonablyudenie-zelenodolsk/zelenodolsk.css">
   <link rel="stylesheet" href="/services/service-pages.css">
   <script src="/app.js?rev=24" defer></script>
 </head>
 <body>
 {{component:header}}
-<main class="sp-main">
-  <nav class="breadcrumbs sp-breadcrumbs" aria-label="Хлебные крошки"><a href="/">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Обслуживание и ремонт</span></nav>
-  <section class="sp-hero sp-hero-maintenance" aria-labelledby="page-title"><div class="sp-hero-copy"><h1 id="page-title">Обслуживание и ремонт видеонаблюдения</h1><p class="sp-offer">Находим неисправность и восстанавливаем работу системы</p><p>Проверяем камеры, регистратор, архив, питание, сеть и просмотр с телефона. Сначала определяем причину, затем согласуем ремонт и стоимость.</p><a class="btn btn-red" href="#final-form">Вызвать специалиста <span>→</span></a></div><img class="sp-hero-image" src="/assets/home-about.webp" alt="Специалист проверяет уличную камеру видеонаблюдения" width="2786" height="1393" fetchpriority="high"></section>
+<main class="surveillance service-rebuild service-maintenance">
+  <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="/">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Обслуживание и ремонт</span></nav>
+  <section class="sv-hero" aria-labelledby="page-title"><div><h1 id="page-title">Обслуживание и ремонт <br>видеонаблюдения</h1><p class="service-offer">Находим неисправность и восстанавливаем работу системы</p><p>Проверяем камеры, регистратор, архив, питание и доступ с телефона. Стоимость ремонта согласуем после диагностики.</p><a class="btn btn-red" href="#final-form">Оставить заявку <span>→</span></a></div></section>
 
-  <section class="sp-section" aria-labelledby="problems-title"><div class="sp-heading"><h2 id="problems-title">Типовые проблемы</h2><p>Работаем с системами Алерон и с оборудованием, установленным другими компаниями, после проверки совместимости.</p></div><div class="sp-zones"><article><h3>Камера не показывает</h3><p>Проверяем питание, кабель, разъёмы, сеть и саму камеру.</p></article><article><h3>Нет записи</h3><p>Проверяем расписание, каналы, регистратор и жёсткий диск.</p></article><article><h3>Пропал архив</h3><p>Диагностируем накопитель и настройки хранения. Не форматируйте диск до проверки, если записи важны.</p></article><article><h3>Ночью ничего не видно</h3><p>Проверяем подсветку, отражения, загрязнение стекла и экспозицию.</p></article><article><h3>Нет доступа с телефона</h3><p>Проверяем интернет, сетевые настройки, учётную запись и приложение.</p></article><article><h3>Камера отключается</h3><p>Проверяем питание, PoE-коммутатор, кабельную линию и перегрев.</p></article></div></section>
+  <section class="sv-section" aria-labelledby="problems-title"><h2 id="problems-title">Типовые проблемы</h2><div class="problem-list service-problems">
+    <article class="problem-card"><img class="problem-icon" src="/assets/figma/problem-face.svg" alt=""><h3>Не работает камера</h3><p>Нет изображения, камера отключается или кадр плохо виден ночью.</p></article>
+    <article class="problem-card problem-card--dark"><img class="problem-icon" src="/assets/figma/problem-archive.svg" alt=""><h3>Нет записи</h3><p>Не сохраняется видео, архив прерывается или не открывается.</p></article>
+    <article class="problem-card problem-card--red"><img class="problem-icon" src="/assets/figma-surveillance/imgPhone2.svg" alt=""><h3>Нет доступа с телефона</h3><p>Приложение не подключается или не показывает камеры и архив.</p></article>
+  </div></section>
 
-  <section class="sp-section" aria-labelledby="tariffs-title"><div class="sp-heading"><h2 id="tariffs-title">Тарифы</h2><p>Формат работ выбираем после короткого разговора о системе и неисправности.</p></div><div class="sp-tariffs"><article><div><h3>Разовый выезд</h3><strong>Диагностика от 2 500 ₽</strong></div><p>Ищем причину конкретной неисправности. Ремонт, замену деталей и итоговую стоимость согласуем после диагностики.</p><a href="#final-form">Оставить заявку <span aria-hidden="true">→</span></a></article><article><div><h3>Ежемесячное обслуживание</h3><strong>Стоимость по договору</strong></div><p>Плановая проверка камер, архива, питания, соединений и доступа с телефона по согласованному графику.</p><a href="#final-form">Обсудить обслуживание <span aria-hidden="true">→</span></a></article></div></section>
+  <section class="sv-section" aria-labelledby="tariffs-title"><h2 id="tariffs-title">Тарифы</h2><div class="prices-table service-tariffs"><table><thead><tr><th scope="col">Формат работ</th><th scope="col">Стоимость</th></tr></thead><tbody><tr><td><strong>Разовый выезд</strong><span>Диагностика конкретной неисправности; ремонт согласуем отдельно.</span></td><td>Диагностика от 2 500 ₽</td></tr><tr><td><strong>Ежемесячное обслуживание</strong><span>Проверка системы по согласованному графику.</span></td><td>По договору</td></tr></tbody></table></div><p class="service-note">Точную стоимость ремонта согласуем после диагностики. Условия регулярного обслуживания зависят от состава системы.</p></section>
 
-  <section class="sp-section" aria-labelledby="diagnostics-title"><div class="sp-heading"><h2 id="diagnostics-title">Что входит в диагностику</h2><p>Проверяем не только неисправное устройство, но и связанные с ним части системы.</p></div><ul class="sp-diagnostics"><li>Изображение со всех камер</li><li>Запись и воспроизведение архива</li><li>Состояние жёсткого диска</li><li>Питание камер и регистратора</li><li>Сетевое оборудование и кабельные соединения</li><li>Удалённый доступ с телефона</li><li>Перечень неисправностей и смета ремонта</li></ul></section>
+  <section class="sv-section" aria-labelledby="diagnostics-title"><h2 id="diagnostics-title">Что входит в диагностику</h2><div class="od-steps">
+    <article><h3><span>01</span>Камеры</h3><ul><li><img src="/assets/figma-outdoor/imgCheck1.svg" alt="">Изображение и ночной режим</li><li><img src="/assets/figma-outdoor/imgCheck1.svg" alt="">Питание и соединения</li><li><img src="/assets/figma-outdoor/imgCheck1.svg" alt="">Кабельная линия</li></ul></article>
+    <article><h3><span>02</span>Запись</h3><ul><li><img src="/assets/figma-outdoor/imgCheck1.svg" alt="">Регистратор и каналы</li><li><img src="/assets/figma-outdoor/imgCheck1.svg" alt="">Состояние диска</li><li><img src="/assets/figma-outdoor/imgCheck1.svg" alt="">Воспроизведение архива</li></ul></article>
+    <article><h3><span>03</span>Доступ</h3><ul><li><img src="/assets/figma-outdoor/imgCheck1.svg" alt="">Сеть и роутер</li><li><img src="/assets/figma-outdoor/imgCheck1.svg" alt="">Просмотр с телефона</li><li><img src="/assets/figma-outdoor/imgCheck1.svg" alt="">Перечень работ и смета</li></ul></article>
+  </div></section>
 
-  <section class="sp-section" aria-labelledby="visit-title"><div class="sp-heading"><h2 id="visit-title">Сроки выезда</h2><p>Время визита подтверждаем до выезда. Точный интервал зависит от адреса, загрузки специалистов и срочности.</p></div><div class="sp-visit"><div><h3>Обращение</h3><p>Принимаем заявки ежедневно с 9:00 до 20:00.</p></div><div><h3>Первичная проверка</h3><p>По телефону уточняем симптомы и проверяем, можно ли восстановить работу удалённо.</p></div><div><h3>Выезд</h3><p>Согласуем дату и временной интервал. Если нужен срочный выезд, проверим ближайшее свободное окно.</p></div></div></section>
+  <section class="sv-section" aria-labelledby="visit-title"><h2 id="visit-title">Сроки выезда</h2><p class="service-section-intro">Ориентировочное время в пути из Казани после согласования выезда. Точный интервал зависит от адреса и загрузки специалистов.</p><div class="zl-travel"><dl>
+    <div><dt><img src="/assets/figma-zelenodolsk/travel_img1.svg" alt="">Осиново</dt><dd><strong>25–40</strong> мин</dd></div>
+    <div><dt><img src="/assets/figma-zelenodolsk/travel_img1.svg" alt="">Васильево</dt><dd><strong>45–60</strong> мин</dd></div>
+    <div><dt><img src="/assets/figma-zelenodolsk/travel_img1.svg" alt="">Зеленодольск</dt><dd><strong>50–70</strong> мин</dd></div>
+    <div><dt><img src="/assets/figma-zelenodolsk/travel_img1.svg" alt="">Айша</dt><dd><strong>60–80</strong> мин</dd></div>
+  </dl><div class="zl-travel-note"><img src="/assets/figma-zelenodolsk/travel_img2.svg" alt=""><div><h3>Выезд по согласованию</h3><p>Это время в пути, а не срок прибытия после заявки. Точный интервал подтверждаем до выезда.</p></div></div></div></section>
 
-  <section class="sp-section sp-faq" aria-labelledby="faq-title"><h2 id="faq-title">Частые вопросы</h2><div class="sp-faq-list"><details><summary>Ремонтируете системы, которые ставили не вы?<span aria-hidden="true">+</span></summary><p>Да. Сначала проверяем совместимость оборудования и определяем причину неисправности.</p></details><details><summary>Можно заменить одну камеру без переделки всей системы?<span aria-hidden="true">+</span></summary><p>Да, если новая камера совместима с регистратором, сетью и способом питания.</p></details><details><summary>Что делать, если жёсткий диск не определяется?<span aria-hidden="true">+</span></summary><p>Не форматируйте и не перезаписывайте его до диагностики, если архив важен.</p></details><details><summary>Можно настроить телефон без замены оборудования?<span aria-hidden="true">+</span></summary><p>Да, если регистратор поддерживает удалённый доступ и подключён к интернету.</p></details></div></section>
-
-  <section class="section final-cta sp-final" id="final-form"><div><h2>Проверим вашу систему</h2><p>Опишите неисправность и адрес объекта. Уточним детали по телефону, согласуем диагностику и время выезда.</p></div>{{component:service-request-form}}</section>
+  <section class="sv-section" aria-labelledby="faq-title"><h2 id="faq-title">Частые вопросы</h2><div class="sv-faq">
+    <details open><summary><span>01</span><h3>Ремонтируете системы других компаний?</h3><i></i></summary><p>Сначала проверяем состав системы и совместимость оборудования, затем определяем доступные варианты ремонта.</p></details>
+    <details><summary><span>02</span><h3>Можно заменить одну камеру?</h3><i></i></summary><p>Да, если новая камера совместима с регистратором, сетью и питанием.</p></details>
+    <details><summary><span>03</span><h3>Что делать, если исчез архив?</h3><i></i></summary><p>Если записи важны, не форматируйте диск до диагностики.</p></details>
+    <details><summary><span>04</span><h3>Как часто нужна плановая проверка?</h3><i></i></summary><p>График зависит от количества камер, условий эксплуатации и требований к записи. Согласуем его после проверки системы.</p></details>
+  </div></section>
+  <section class="section final-cta" id="final-form"><div><h2>Проверим вашу систему <br>видеонаблюдения</h2><p>Опишите неисправность и адрес объекта. Уточним детали, согласуем диагностику и время выезда.</p></div>{{component:service-request-form}}</section>
 </main>
 {{component:footer}}
 </body>
