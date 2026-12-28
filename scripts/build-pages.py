@@ -9,6 +9,8 @@ from case_renderer import render_case
 ROOT = Path(__file__).resolve().parent.parent
 PATTERN = re.compile(r'\{\{component:([a-z][a-z0-9-]*)\}\}')
 PAGES = {
+    'design-service': ('src/design-service.html', 'proektirovanie-videonablyudeniya/index.html', '/videonablyudenie-dlya-chastnogo-doma/', '#final-form'),
+    'maintenance-service': ('src/maintenance-service.html', 'obsluzhivanie-videonablyudeniya/index.html', '/videonablyudenie-dlya-chastnogo-doma/', '#final-form'),
     'pages': ('src/pages.html', 'pages/index.html', None, '#final-form'),
     'zelenodolsk': ('src/zelenodolsk.html', 'videonablyudenie-zelenodolsk/index.html', '/videonablyudenie-dlya-chastnogo-doma/', '#final-form'),
     'outdoor': ('src/outdoor.html', 'ulichnoe-videonablyudenie/index.html', '/videonablyudenie-dlya-chastnogo-doma/', '#final-form'),
@@ -28,8 +30,6 @@ PAGES = {
 REQUIRED = {'header', 'footer', 'lead-form'}
 LEGACY_FOOTER_PAGES = (
     'ip-videonablyudenie/index.html',
-    'obsluzhivanie-videonablyudeniya/index.html',
-    'proektirovanie-videonablyudeniya/index.html',
     'videonablyudenie-dlya-dachi/index.html',
     'videonablyudenie-dlya-kvartiry/index.html',
     'videonablyudenie-s-dostupom-s-telefona/index.html',
@@ -44,7 +44,7 @@ def render(name):
     source, _, active, cta = PAGES[name]
     template = (render_case(source) if source.startswith('src/cases/') else render_article(source)) if source.endswith('.json') else (ROOT / source).read_text(encoding='utf-8')
     components = PATTERN.findall(template)
-    required = {'header', 'footer'} if name == 'pages' else REQUIRED
+    required = {'header', 'footer'} if name == 'pages' else {'header', 'footer', 'service-request-form'} if name in {'design-service', 'maintenance-service'} else REQUIRED
     if not required.issubset(components) or len(components) != len(set(components)):
         raise ValueError(f'{source}: общие компоненты отсутствуют или повторяются')
 
